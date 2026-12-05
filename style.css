@@ -404,6 +404,9 @@ header {
 
 .skill-icon {
     font-size: 1.2rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
 }
 
 .skill-list {

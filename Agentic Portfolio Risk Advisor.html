@@ -474,59 +474,6 @@
             font-weight: 600;
             margin-top: 8px;
         }
-
-        /* Iframe Embed */
-        .demo-iframe-wrapper {
-            position: relative;
-            margin: 30px 0;
-            border-radius: 16px;
-            overflow: hidden;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
-            border: 2px solid rgba(0,123,255,0.25);
-        }
-
-        .demo-iframe-wrapper iframe {
-            width: 100%;
-            height: 700px;
-            border: none;
-            display: block;
-        }
-
-        .iframe-overlay-bar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            background: var(--secondary);
-            padding: 10px 20px;
-            border-bottom: 1px solid rgba(0,0,0,0.08);
-        }
-
-        .iframe-overlay-bar span {
-            font-size: 13px;
-            color: var(--text);
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .iframe-overlay-bar span i {
-            color: #28a745;
-        }
-
-        .iframe-open-btn {
-            font-size: 12px;
-            font-weight: 600;
-            color: var(--highlight);
-            text-decoration: none;
-            display: flex;
-            align-items: center;
-            gap: 5px;
-            transition: opacity 0.2s;
-        }
-
-        .iframe-open-btn:hover {
-            opacity: 0.7;
-        }
     </style>
 </head>
 
@@ -604,9 +551,9 @@
                     factory supporting Google Gemini 2.5 Flash and Anthropic Claude, backed by SQLite conversational
                     history tracking (SQLChatMessageHistory) to maintain context across multi-turn user interactions.
                 </li>
-                <li><strong>Production Web Dashboard:</strong> Developed a high-aesthetic, dark-themed Streamlit
-                    interactive UI featuring dynamic Plotly asset allocation donuts, VaR vs Beta risk scatter matrices,
-                    and INR currency formatting (₹ Rupees, Lakhs, Crores).</li>
+                <li><strong>Production Web Dashboard:</strong> Built a responsive Next.js and TypeScript dashboard for an AI-powered portfolio risk advisor,
+                    featuring interactive allocation and VaR-vs-Beta charts, live risk metrics, sortable holdings, AI-generated recommendations and news summaries, and Indian-format INR values (₹, Lakhs, Crores). Integrated it with the FastAPI backend and deployed it as a separate GCP Cloud Run service.
+                </li>
             </ul>
         </div>
     </section>
@@ -709,7 +656,7 @@
                 <div class="tech-item"><i class="fas fa-chart-bar"></i> Streamlit & Plotly</div>
                 <div class="tech-item"><i class="fas fa-server"></i> yfinance & Pandas</div>
                 <div class="tech-item"><i class="fas fa-box"></i> SQLite Memory</div>
-                <div class="tech-item"><i class="fab fa-docker"></i> Docker & GitHub Actions</div>
+                <div class="tech-item"><i class="fab fa-docker"></i> Docker,GCP Cloud Run & GitHub Actions</div>
             </div>
 
             <h3>Engineering Best Practices & DevOps Strategy:</h3>
@@ -776,7 +723,7 @@
                 <h3>🤖 Try the Live Agent Now</h3>
                 <p>A dark-themed Streamlit dashboard powered by multi-agent LLMs, real-time market data, and
                     Pinecone RAG news intelligence — running live on the cloud.</p>
-                <a href="https://riskanalysisagentgit-rgyctpx8pabuaxv9u5mrqx.streamlit.app/"
+                <a href="https://risk-advisor-web-266811956116.us-central1.run.app/"
                     class="demo-btn" target="_blank">
                     <i class="fas fa-external-link-alt"></i> Launch Live Demo
                 </a>
@@ -786,13 +733,13 @@
             <div class="demo-iframe-wrapper">
                 <div class="iframe-overlay-bar">
                     <span><i class="fas fa-circle"></i> Live &mdash; Agentic Portfolio Risk Advisor</span>
-                    <a href="https://riskanalysisagentgit-rgyctpx8pabuaxv9u5mrqx.streamlit.app/"
+                    <a href="https://risk-advisor-web-266811956116.us-central1.run.app/"
                         class="iframe-open-btn" target="_blank">
                         <i class="fas fa-external-link-alt"></i> Open in Full Screen
                     </a>
                 </div>
                 <iframe
-                    src="https://riskanalysisagentgit-rgyctpx8pabuaxv9u5mrqx.streamlit.app/?embed=true"
+                    src="https://risk-advisor-web-266811956116.us-central1.run.app/"
                     title="Agentic Portfolio Risk Advisor - Live Demo"
                     allow="camera; microphone; fullscreen"
                     loading="lazy">
